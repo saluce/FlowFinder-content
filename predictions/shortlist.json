@@ -4,7 +4,7 @@
   "engine": "phone-b-portfolio-1",
   "shortlist": {
     "schema": 1,
-    "asOf": "2026-12-05T03:00:15.731722+00:00",
+    "asOf": "2026-12-06T03:00:12.496046+00:00",
     "suite": "shadow-2",
     "sourceVersion": "0.10.13-web.2",
     "selection": "B only: best portable candidate by matched daily-weighted 1/3/6/12h error reduction; >=48 issues, >=3 UTC dates, >=1 wet forecast date, >=80% coverage, >5% improvement. This is a relaxed experimental shortlist, not the Lab automatic promotion rule or proof of future skill. Fallback: original phase-response hypothesis. No outcome-dependent selection occurs on phone.",
@@ -14,12 +14,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-742006",
         "modelSha256": "56167ec3edbdd85dc65385a4ce92f50c11990c289716c4d2293d0f47364ec30e",
-        "improvement_pct": 13.4627551781091,
-        "matched_issues": 812,
-        "utc_days": 25,
-        "wet_days": 14,
+        "improvement_pct": 12.984665743338377,
+        "matched_issues": 805,
+        "utc_days": 26,
+        "wet_days": 16,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:54:38.372098Z",
+        "evidenceAsOf": "2026-12-06T01:07:34.419999Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "722421": {
@@ -27,12 +27,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lune-0.2.2-722421",
         "modelSha256": "e65712c81ada67bfae70608c69934bfe441cc75159bc67fb1e7b934a74a6a032",
-        "improvement_pct": 16.641873756359164,
-        "matched_issues": 785,
-        "utc_days": 25,
-        "wet_days": 15,
+        "improvement_pct": 16.06815556167847,
+        "matched_issues": 781,
+        "utc_days": 26,
+        "wet_days": 16,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:55:24.500260Z",
+        "evidenceAsOf": "2026-12-06T01:08:59.035582Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "751613": {
@@ -40,12 +40,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-751613",
         "modelSha256": "6fdac163d422f568ba19f91800fd4fe6ad25e1824d516e12e714712ea42e3ddd",
-        "improvement_pct": 11.809227067354154,
-        "matched_issues": 799,
-        "utc_days": 26,
+        "improvement_pct": 11.52064517980581,
+        "matched_issues": 796,
+        "utc_days": 27,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:55:49.806816Z",
+        "evidenceAsOf": "2026-12-06T01:09:35.110673Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "761659": {
@@ -53,12 +53,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-761659",
         "modelSha256": "4e25f68f990d6eb11e59fd78ee3ad08636e7f659a1dd40e808f92df9917e437c",
-        "improvement_pct": 12.84638850983934,
-        "matched_issues": 549,
-        "utc_days": 26,
+        "improvement_pct": 11.977950659479662,
+        "matched_issues": 526,
+        "utc_days": 27,
         "wet_days": 13,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:01:37.785498Z",
+        "evidenceAsOf": "2026-12-06T01:10:55.972569Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "762505": {
@@ -66,12 +66,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-762505",
         "modelSha256": "3008ac4cae7d852be8a197a1b1aa29af31e517fe8593874372a3769baf776bc9",
-        "improvement_pct": 8.163585598640902,
-        "matched_issues": 539,
-        "utc_days": 26,
+        "improvement_pct": 7.696487021043633,
+        "matched_issues": 517,
+        "utc_days": 27,
         "wet_days": 13,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:57:11.592144Z",
+        "evidenceAsOf": "2026-12-06T01:25:50.893787Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "744130": {
@@ -79,12 +79,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-744130",
         "modelSha256": "054ef5fbf4b179c7e9ccf4597cec34c4cb2f140159988bc809626cb86c319c8c",
-        "improvement_pct": 10.496145070977345,
-        "matched_issues": 543,
-        "utc_days": 26,
-        "wet_days": 15,
+        "improvement_pct": 10.339190106997899,
+        "matched_issues": 521,
+        "utc_days": 27,
+        "wet_days": 17,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:02:15.962291Z",
+        "evidenceAsOf": "2026-12-06T01:11:28.414938Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "730511": {
@@ -92,12 +92,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-730511",
         "modelSha256": "6f2476494584e712ae28db8bf738ed468cf5cdc6f21641035e91f6db221c9df2",
-        "improvement_pct": 6.60120643561012,
-        "matched_issues": 673,
-        "utc_days": 24,
+        "improvement_pct": 6.299710412782987,
+        "matched_issues": 671,
+        "utc_days": 25,
         "wet_days": 12,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:56:11.699542Z",
+        "evidenceAsOf": "2026-12-06T01:10:03.512306Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "761104": {
@@ -105,12 +105,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-761104",
         "modelSha256": "8bcc8342b44e755d7faa8d7886798fe45232c8c7fe7d7c6a0c73d9a1145c5135",
-        "improvement_pct": 9.522766293235458,
-        "matched_issues": 548,
-        "utc_days": 26,
+        "improvement_pct": 9.064317353817916,
+        "matched_issues": 526,
+        "utc_days": 27,
         "wet_days": 13,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:01:55.078740Z",
+        "evidenceAsOf": "2026-12-06T01:11:12.707012Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "735022": {
@@ -118,12 +118,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-735022",
         "modelSha256": "511100c02e5b75db9c3977d5ecb094320d602d00617201a7cfbb5f6e8765e9ae",
-        "improvement_pct": 25.068601036937626,
-        "matched_issues": 537,
-        "utc_days": 25,
+        "improvement_pct": 25.01923555657635,
+        "matched_issues": 516,
+        "utc_days": 26,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:56:55.480065Z",
+        "evidenceAsOf": "2026-12-06T01:25:28.154782Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "730203": {
@@ -131,12 +131,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-730203",
         "modelSha256": "7434957dbc9bfb3df8d5dd38702209bfb826971478e479aa0503cee947dc0304",
-        "improvement_pct": 9.388905354866147,
-        "matched_issues": 487,
-        "utc_days": 24,
+        "improvement_pct": 9.187138362088154,
+        "matched_issues": 466,
+        "utc_days": 25,
         "wet_days": 15,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:03:14.817635Z",
+        "evidenceAsOf": "2026-12-06T01:11:44.325705Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "735328": {
@@ -144,12 +144,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.2.0-735328",
         "modelSha256": "cd32ca3951934b8e4fba8eb0153d5216c38c0a64ecb24011f8b904f7172be51c",
-        "improvement_pct": 10.535054797224946,
-        "matched_issues": 599,
-        "utc_days": 26,
-        "wet_days": 14,
+        "improvement_pct": 10.324382171238014,
+        "matched_issues": 578,
+        "utc_days": 27,
+        "wet_days": 16,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:57:25.116085Z",
+        "evidenceAsOf": "2026-12-06T01:26:08.782327Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "735123": {
@@ -157,12 +157,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-735123",
         "modelSha256": "980ef099ea7faf629aeffe1febd456d6d10ff4bc9166a57de7623a87bfc14e00",
-        "improvement_pct": 32.324850592469154,
-        "matched_issues": 546,
-        "utc_days": 25,
+        "improvement_pct": 31.897367037578643,
+        "matched_issues": 525,
+        "utc_days": 26,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:02:39.113779Z",
+        "evidenceAsOf": "2026-12-06T01:12:09.178842Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "743509": {
@@ -170,7 +170,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "lakes-0.3.0-743509",
         "modelSha256": "d874b80c982971a8e3bec5046b3550a855301cbe934b0d6ac033dd2243a05e36",
-        "evidenceAsOf": "2026-12-05T01:14:31.584757Z",
+        "evidenceAsOf": "2026-12-06T01:26:26.789490Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "765052": {
@@ -178,7 +178,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "lakes-0.3.0-765052",
         "modelSha256": "0963da4c296785f9bf3b745aaaf23a488a1fb69c90a1b6ef3f9d5318dc324248",
-        "evidenceAsOf": "2026-12-05T01:04:13.380470Z",
+        "evidenceAsOf": "2026-12-06T01:12:34.641248Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "737537": {
@@ -186,15 +186,20 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "lakes-0.3.0-737537",
         "modelSha256": "32e28f04d565a603616e6bd29f3386acc487a4eb330cbfdd0bf1b8bf98c8bee6",
-        "evidenceAsOf": "2026-12-05T01:15:23.766457Z",
+        "evidenceAsOf": "2026-12-06T01:26:43.801109Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "740101": {
-        "variant": "phase_response",
-        "basis": "phase-response hypothesis; no qualifying portable challenger",
+        "variant": "short_trend_fast_fall",
+        "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-740101",
         "modelSha256": "41398e4f38cd84012a473fb2a37ae0b6a082f44e17cc958799ee99e2b84a31b0",
-        "evidenceAsOf": "2026-12-04T16:30:00Z",
+        "improvement_pct": 20.493684435529165,
+        "matched_issues": 87,
+        "utc_days": 17,
+        "wet_days": 11,
+        "coverage": 0.8365384615384616,
+        "evidenceAsOf": "2026-12-05T15:09:09.822040Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "735430": {
@@ -215,12 +220,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-730404",
         "modelSha256": "6dab647aad3cba62ef6e144d95aed271019197a8d7d647f09ab40b81592e58a8",
-        "improvement_pct": 5.2293463939698475,
-        "matched_issues": 538,
-        "utc_days": 25,
+        "improvement_pct": 5.2176564591384205,
+        "matched_issues": 513,
+        "utc_days": 26,
         "wet_days": 15,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:04:26.532789Z",
+        "evidenceAsOf": "2026-12-06T01:13:00.613598Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "730120": {
@@ -228,12 +233,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-730120",
         "modelSha256": "ae57b6024780fa6b53dba5679f8b42af14d7a047c632278581bc8333154fea4f",
-        "improvement_pct": 6.162024026111145,
-        "matched_issues": 479,
-        "utc_days": 26,
-        "wet_days": 15,
+        "improvement_pct": 5.856151615522616,
+        "matched_issues": 455,
+        "utc_days": 27,
+        "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:57:57.387877Z",
+        "evidenceAsOf": "2026-12-06T01:27:23.004329Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "751007": {
@@ -241,12 +246,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-751007",
         "modelSha256": "16d021e4ff3590210ab48581a4bae1e963085ee1e8695949e606a13ecc4b20c4",
-        "improvement_pct": 7.337650133287204,
-        "matched_issues": 588,
-        "utc_days": 26,
-        "wet_days": 15,
+        "improvement_pct": 8.702401780008763,
+        "matched_issues": 567,
+        "utc_days": 27,
+        "wet_days": 17,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:04:53.667205Z",
+        "evidenceAsOf": "2026-12-06T01:13:16.244278Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "750504": {
@@ -254,12 +259,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-750504",
         "modelSha256": "75b48f1e010f1efef7750f7e8357c98ec285669f300b463bb817ede145bd61d3",
-        "improvement_pct": 7.739035696638247,
-        "matched_issues": 539,
-        "utc_days": 25,
+        "improvement_pct": 7.567012737397613,
+        "matched_issues": 516,
+        "utc_days": 26,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:58:29.588646Z",
+        "evidenceAsOf": "2026-12-06T01:27:02.312778Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "750605": {
@@ -267,7 +272,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "lakes-0.3.0-750605",
         "modelSha256": "7ee9d6c9b791026ff15a4ac18bcfacc02d1131e6c79ce44a4a3eea9c77a84389",
-        "evidenceAsOf": "2026-12-05T01:04:39.674611Z",
+        "evidenceAsOf": "2026-12-06T01:14:17.096279Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "743008": {
@@ -275,15 +280,20 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "lakes-0.3.0-743008",
         "modelSha256": "0b68ded975082ea5e400aef8041ce5a8b345a42f3511b941a758e2d3c3f78d3f",
-        "evidenceAsOf": "2026-12-04T20:58:28.402498Z",
+        "evidenceAsOf": "2026-12-05T15:18:36.343549Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "735226": {
-        "variant": "phase_response",
-        "basis": "phase-response hypothesis; no qualifying portable challenger",
+        "variant": "less_rain",
+        "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-735226",
         "modelSha256": "a6ab74b6ff575c83a2079bffccadad7889173b78f977f611728e605618f585a6",
-        "evidenceAsOf": "2026-12-05T01:05:05.753318Z",
+        "improvement_pct": 5.206170119586857,
+        "matched_issues": 525,
+        "utc_days": 26,
+        "wet_days": 15,
+        "coverage": 1.0,
+        "evidenceAsOf": "2026-12-06T01:15:30.609844Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "730100": {
@@ -291,12 +301,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-730100",
         "modelSha256": "5afa4554adc671196688bc4738644ea57b9ce0649bf614181c1b1323e86ca96a",
-        "improvement_pct": 5.493021904878209,
-        "matched_issues": 594,
-        "utc_days": 26,
-        "wet_days": 15,
+        "improvement_pct": 5.837485753482474,
+        "matched_issues": 571,
+        "utc_days": 27,
+        "wet_days": 16,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:58:46.359012Z",
+        "evidenceAsOf": "2026-12-06T01:27:45.285737Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "737526": {
@@ -304,12 +314,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-737526",
         "modelSha256": "4dc80bb91d31893cc7a7618282b62a203994366e454d586c94503dc92b464342",
-        "improvement_pct": 5.932322763240445,
-        "matched_issues": 596,
-        "utc_days": 26,
-        "wet_days": 15,
+        "improvement_pct": 6.351778497576303,
+        "matched_issues": 575,
+        "utc_days": 27,
+        "wet_days": 17,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:05:19.515591Z",
+        "evidenceAsOf": "2026-12-06T01:15:56.714121Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "735019": {
@@ -317,12 +327,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-735019",
         "modelSha256": "e3531b5db8766dd822968ca4ba57b0c0d61d83df1bf501753c92f8a59807b603",
-        "improvement_pct": 8.845338749091603,
-        "matched_issues": 588,
-        "utc_days": 26,
+        "improvement_pct": 8.53990116770304,
+        "matched_issues": 565,
+        "utc_days": 27,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T00:59:12.394521Z",
+        "evidenceAsOf": "2026-12-06T01:28:03.363499Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "761515": {
@@ -330,12 +340,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-761515",
         "modelSha256": "8890844e975f35a56e807ef2a73cd38e7526d5c9271ce7b0ff4718fae7a93287",
-        "improvement_pct": 5.900490362281221,
-        "matched_issues": 591,
-        "utc_days": 26,
+        "improvement_pct": 5.530853371812158,
+        "matched_issues": 570,
+        "utc_days": 27,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:05:45.330345Z",
+        "evidenceAsOf": "2026-12-06T01:16:16.688894Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "754016": {
@@ -343,7 +353,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "lakes-0.3.0-754016",
         "modelSha256": "4789abd6da2ca1a3ea402504bc90ef5401477073239d5b07d7c1fa3a6ffc912a",
-        "evidenceAsOf": "2026-12-05T00:59:27.534998Z",
+        "evidenceAsOf": "2026-12-06T01:28:19.461523Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "731013": {
@@ -351,12 +361,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-731013",
         "modelSha256": "874031c9c6c09b29f1f2e8c9e2f2dafaa184a35a0942dc04ec2e8c112deb08a8",
-        "improvement_pct": 5.621517791818705,
-        "matched_issues": 551,
-        "utc_days": 25,
+        "improvement_pct": 6.419209283325536,
+        "matched_issues": 528,
+        "utc_days": 26,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:05:32.518828Z",
+        "evidenceAsOf": "2026-12-06T01:17:22.869736Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "761706": {
@@ -364,7 +374,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "lakes-0.3.0-761706",
         "modelSha256": "164073860a9ed55811a734360a2425acf31bba51c5ae78afa12e39f64ad4c5c4",
-        "evidenceAsOf": "2026-12-05T00:59:56.203141Z",
+        "evidenceAsOf": "2026-12-06T01:28:34.321543Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "765005": {
@@ -372,12 +382,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-765005",
         "modelSha256": "9e91eda2c4c1dc70aa3f2b0bcd98d59c2a7a382104804ad37e85c2f4c7718dd5",
-        "improvement_pct": 7.491966550304828,
-        "matched_issues": 589,
-        "utc_days": 26,
+        "improvement_pct": 7.702881874810321,
+        "matched_issues": 567,
+        "utc_days": 27,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:05:57.885333Z",
+        "evidenceAsOf": "2026-12-06T01:16:36.784947Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "750917": {
@@ -385,12 +395,12 @@
         "basis": "provisional matched evidence",
         "modelId": "lakes-0.3.0-750917",
         "modelSha256": "e4e588ee3a60d88a3a4282a13543be6b85e2fdc98f523667f03674561df280ea",
-        "improvement_pct": 9.121328035475418,
-        "matched_issues": 589,
-        "utc_days": 26,
+        "improvement_pct": 9.044299216115634,
+        "matched_issues": 567,
+        "utc_days": 27,
         "wet_days": 13,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:00:37.220064Z",
+        "evidenceAsOf": "2026-12-06T01:29:09.422804Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2309": {
@@ -398,12 +408,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-L2309",
         "modelSha256": "da8bd7b0a04c086e56188d2752163b01f717ee16d686c31621d5eb2b7530f16a",
-        "improvement_pct": 7.800330982981762,
-        "matched_issues": 606,
-        "utc_days": 26,
+        "improvement_pct": 7.529511673807296,
+        "matched_issues": 584,
+        "utc_days": 27,
         "wet_days": 16,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:06:26.474768Z",
+        "evidenceAsOf": "2026-12-06T01:16:58.619160Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2306": {
@@ -411,12 +421,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F2306",
         "modelSha256": "d40b0eace509b8690eae907b64d926a266c5be5c3d12b5921f2ec18e39da9d1a",
-        "improvement_pct": 6.052108516658594,
-        "matched_issues": 586,
-        "utc_days": 26,
+        "improvement_pct": 6.01891201180964,
+        "matched_issues": 565,
+        "utc_days": 27,
         "wet_days": 13,
-        "coverage": 0.968595041322314,
-        "evidenceAsOf": "2026-12-05T01:01:08.001762Z",
+        "coverage": 0.9691252144082333,
+        "evidenceAsOf": "2026-12-06T01:28:50.252466Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2208": {
@@ -424,7 +434,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-L2208",
         "modelSha256": "fd8af712408091f3338b5f78ab8a7e608c6009dcc4d6840ec0d6c399e2fd2c1e",
-        "evidenceAsOf": "2026-12-05T01:06:40.657435Z",
+        "evidenceAsOf": "2026-12-06T01:18:00.830437Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2205": {
@@ -432,12 +442,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-L2205",
         "modelSha256": "dd362a6d9472bbd20e1fbe861901723e3e96a190a4fec95605fe3ae89bdc96a8",
-        "improvement_pct": 5.343408465774926,
-        "matched_issues": 576,
-        "utc_days": 26,
+        "improvement_pct": 5.315651973686668,
+        "matched_issues": 557,
+        "utc_days": 27,
         "wet_days": 11,
-        "coverage": 0.9536423841059603,
-        "evidenceAsOf": "2026-12-05T01:15:40.372937Z",
+        "coverage": 0.9554030874785592,
+        "evidenceAsOf": "2026-12-06T01:29:24.249195Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2203": {
@@ -445,7 +455,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-L2203",
         "modelSha256": "1d217a199695179b5e6fe2565c35557bfbcd9cb663912e435d01186ca149b5cd",
-        "evidenceAsOf": "2026-12-05T01:06:54.961069Z",
+        "evidenceAsOf": "2026-12-06T01:17:37.923022Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L1907": {
@@ -453,12 +463,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-L1907",
         "modelSha256": "af599ec38b013973ad9a3fe4950449c8ad1e5e720666c552f73b034c4e372dfb",
-        "improvement_pct": 7.593421882161438,
-        "matched_issues": 595,
-        "utc_days": 26,
+        "improvement_pct": 7.28425961604852,
+        "matched_issues": 575,
+        "utc_days": 27,
         "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:15:57.027381Z",
+        "evidenceAsOf": "2026-12-06T01:29:41.155329Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F1903": {
@@ -466,7 +476,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F1903",
         "modelSha256": "2a9ce22bcfe51fb5f12af24826b64252a70b5e3e6ccd62840d5703f75e848567",
-        "evidenceAsOf": "2026-12-05T01:07:11.781033Z",
+        "evidenceAsOf": "2026-12-06T01:18:16.174120Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2008": {
@@ -474,12 +484,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-L2008",
         "modelSha256": "35f31cd6d4fa3401bc4fec507939ad8216fd99e546f16e7892d4f1271be7bf87",
-        "improvement_pct": 6.691268889003686,
-        "matched_issues": 597,
-        "utc_days": 26,
+        "improvement_pct": 6.61153566102729,
+        "matched_issues": 575,
+        "utc_days": 27,
         "wet_days": 12,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:16:13.069086Z",
+        "evidenceAsOf": "2026-12-06T01:29:58.557956Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2106": {
@@ -487,7 +497,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F2106",
         "modelSha256": "c157fd1c3c874ccc7b7bd84bef752e8e68a3c1ad121fb0c712d26b5dd27a57e4",
-        "evidenceAsOf": "2026-12-05T01:07:27.634825Z",
+        "evidenceAsOf": "2026-12-06T01:18:34.314257Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F1707": {
@@ -495,12 +505,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F1707",
         "modelSha256": "7a0244daea0ffbe1f2e2e3e6a0ce3caf14bfc84d98d3a15657c62030b19d9919",
-        "improvement_pct": 6.614617754790913,
-        "matched_issues": 573,
-        "utc_days": 26,
+        "improvement_pct": 5.944566532132294,
+        "matched_issues": 553,
+        "utc_days": 27,
         "wet_days": 12,
-        "coverage": 0.9581939799331104,
-        "evidenceAsOf": "2026-12-05T01:16:26.958288Z",
+        "coverage": 0.9617391304347827,
+        "evidenceAsOf": "2026-12-06T01:30:39.798529Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L1203": {
@@ -508,7 +518,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-L1203",
         "modelSha256": "3bc3391f0a55b08abb076cbf6ea82d626c4e97774e8803acdd8f0cbdb72adccb",
-        "evidenceAsOf": "2026-12-05T01:07:44.452349Z",
+        "evidenceAsOf": "2026-12-06T01:18:51.857035Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L0509": {
@@ -516,7 +526,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-L0509",
         "modelSha256": "8329468d8b71d8083738e35d07888ce4599617eacbbc88dda3eddc441fb3e147",
-        "evidenceAsOf": "2026-12-05T01:16:40.344544Z",
+        "evidenceAsOf": "2026-12-06T01:31:31.881044Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L0607": {
@@ -524,12 +534,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-L0607",
         "modelSha256": "cf5a8d33aef13e553a22722400f30c7a6c4b6da2e57a32146fb9d8250ecf59a4",
-        "improvement_pct": 7.534787943758923,
-        "matched_issues": 609,
-        "utc_days": 26,
-        "wet_days": 13,
+        "improvement_pct": 7.5797053714445655,
+        "matched_issues": 588,
+        "utc_days": 27,
+        "wet_days": 12,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:08:00.156213Z",
+        "evidenceAsOf": "2026-12-06T01:19:09.375052Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2905": {
@@ -537,7 +547,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-L2905",
         "modelSha256": "f08dee879e777a65da691a3762ab5d695f5eea8171c54e5a8ee55e4a798341b3",
-        "evidenceAsOf": "2026-12-05T01:17:25.481066Z",
+        "evidenceAsOf": "2026-12-06T01:31:06.007263Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2807": {
@@ -545,7 +555,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F2807",
         "modelSha256": "7663d800d4a0d1f3a929096413c11b26c533c9f6bb2c2023d87accfc2802584c",
-        "evidenceAsOf": "2026-12-05T01:08:17.681784Z",
+        "evidenceAsOf": "2026-12-06T01:19:57.085238Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2200": {
@@ -553,12 +563,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-L2200",
         "modelSha256": "ae5027da1f46c7edd30cdcfd8315b204c2eaa646c0a9de967c073aea9834d858",
-        "improvement_pct": 9.453546719218659,
-        "matched_issues": 600,
-        "utc_days": 26,
+        "improvement_pct": 9.283679909556344,
+        "matched_issues": 578,
+        "utc_days": 27,
         "wet_days": 10,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:17:09.503375Z",
+        "evidenceAsOf": "2026-12-06T01:31:57.494441Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2508": {
@@ -566,12 +576,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F2508",
         "modelSha256": "d29a974cf06dbfe76dd4212a79a014d219dc88b4e4a490185e35c8f924d4a6be",
-        "improvement_pct": 7.253650727364068,
-        "matched_issues": 585,
-        "utc_days": 26,
+        "improvement_pct": 6.962574333266971,
+        "matched_issues": 565,
+        "utc_days": 27,
         "wet_days": 11,
-        "coverage": 0.9685430463576159,
-        "evidenceAsOf": "2026-12-05T01:08:47.605050Z",
+        "coverage": 0.9691252144082333,
+        "evidenceAsOf": "2026-12-06T01:19:31.683757Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F3523": {
@@ -579,7 +589,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F3523",
         "modelSha256": "1a2c98939389356b0d6027e992838922b9fe027261faca926b7670353f74ee56",
-        "evidenceAsOf": "2026-12-05T01:17:38.116240Z",
+        "evidenceAsOf": "2026-12-06T01:32:21.897093Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F3505": {
@@ -587,12 +597,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F3505",
         "modelSha256": "7f90dd834364194fdaf7eb691e82e2d44991dcf3e8235fcaefc4cc052b5c3c11",
-        "improvement_pct": 8.082387485733946,
-        "matched_issues": 574,
-        "utc_days": 26,
-        "wet_days": 16,
-        "coverage": 0.9519071310116086,
-        "evidenceAsOf": "2026-12-05T01:09:19.616862Z",
+        "improvement_pct": 7.750943577098759,
+        "matched_issues": 553,
+        "utc_days": 27,
+        "wet_days": 15,
+        "coverage": 0.9518072289156626,
+        "evidenceAsOf": "2026-12-06T01:20:53.785698Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F3504": {
@@ -600,7 +610,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F3504",
         "modelSha256": "96a5f2dc44a1c9338d10f044206152988ce505f111d8dbc0139dbbf28cd7db98",
-        "evidenceAsOf": "2026-12-05T01:17:50.739856Z",
+        "evidenceAsOf": "2026-12-06T01:32:45.003864Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F3501": {
@@ -608,7 +618,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F3501",
         "modelSha256": "8fd191d716c0f42f663a5ebcccd004782de2975f1d3c2d5cea3ae8702daea1d7",
-        "evidenceAsOf": "2026-12-05T01:09:50.980101Z",
+        "evidenceAsOf": "2026-12-06T01:20:12.488952Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F3606": {
@@ -616,12 +626,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F3606",
         "modelSha256": "21d583494b93933f75ea2ab953e4161393c812ffa982110f4272ee61b4dc9c0e",
-        "improvement_pct": 9.94158708985098,
-        "matched_issues": 565,
-        "utc_days": 26,
-        "wet_days": 12,
-        "coverage": 0.9576271186440678,
-        "evidenceAsOf": "2026-12-05T01:18:18.152641Z",
+        "improvement_pct": 9.95829551077922,
+        "matched_issues": 544,
+        "utc_days": 27,
+        "wet_days": 13,
+        "coverage": 0.9577464788732394,
+        "evidenceAsOf": "2026-12-06T01:33:11.398646Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L2351": {
@@ -629,12 +639,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-L2351",
         "modelSha256": "be5f2bd392474d2164f83e714e3593255c8b75c0418504dd14e3ef0d7be6bb36",
-        "improvement_pct": 6.257638679902505,
-        "matched_issues": 592,
-        "utc_days": 26,
+        "improvement_pct": 5.791738831360095,
+        "matched_issues": 571,
+        "utc_days": 27,
         "wet_days": 16,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:10:07.311538Z",
+        "evidenceAsOf": "2026-12-06T01:20:33.899921Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "L1231": {
@@ -642,7 +652,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-L1231",
         "modelSha256": "68ce3fecaed52d544b83b4cdc54a947c4f3b3e5fb818d5db5af415eb8b523c97",
-        "evidenceAsOf": "2026-12-05T01:18:32.331745Z",
+        "evidenceAsOf": "2026-12-06T01:34:09.359612Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F1003": {
@@ -650,7 +660,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F1003",
         "modelSha256": "e238b858e7fd1563e4884f53caa033716a7ff5b8e0ad51c28d4e94d235ecc221",
-        "evidenceAsOf": "2026-12-05T01:10:55.456654Z",
+        "evidenceAsOf": "2026-12-06T01:21:10.767193Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "710151": {
@@ -658,7 +668,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-710151",
         "modelSha256": "4debecfd06d83a2bdf205c5eb58febfaf98ef63c9b65ccb84baf494f9eee67e3",
-        "evidenceAsOf": "2026-12-05T01:19:29.513725Z",
+        "evidenceAsOf": "2026-12-06T01:33:36.935102Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "724326": {
@@ -666,7 +676,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-724326",
         "modelSha256": "eebf43448430b31be8cae2bfe9e4ed38413fe37c2c5c31ef9449835802246743",
-        "evidenceAsOf": "2026-12-05T01:10:37.418147Z",
+        "evidenceAsOf": "2026-12-06T01:21:30.297373Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2603": {
@@ -674,12 +684,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F2603",
         "modelSha256": "b359a922c78d4a648f8680dc582954963d25ffd7e69d724102f9cda70b54f3f8",
-        "improvement_pct": 5.50102262253099,
-        "matched_issues": 584,
-        "utc_days": 26,
+        "improvement_pct": 5.313633926030397,
+        "matched_issues": 564,
+        "utc_days": 27,
         "wet_days": 18,
-        "coverage": 0.9684908789386402,
-        "evidenceAsOf": "2026-12-05T01:18:45.684420Z",
+        "coverage": 0.9707401032702238,
+        "evidenceAsOf": "2026-12-06T01:34:37.481796Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F0806": {
@@ -687,12 +697,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F0806",
         "modelSha256": "65af5a632c945370e41dedc63caefb516cedaecd087b9d8e483cae5166676529",
-        "improvement_pct": 7.02333603807211,
-        "matched_issues": 601,
-        "utc_days": 26,
+        "improvement_pct": 6.865172734711898,
+        "matched_issues": 580,
+        "utc_days": 27,
         "wet_days": 13,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:11:27.818790Z",
+        "evidenceAsOf": "2026-12-06T01:21:48.788853Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F0304": {
@@ -700,7 +710,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F0304",
         "modelSha256": "d3298a9eb345b1b80b8d91e09e0fe58b0c006c72e3692ed904965c930ed5ab88",
-        "evidenceAsOf": "2026-12-05T01:19:01.247210Z",
+        "evidenceAsOf": "2026-12-06T01:35:03.230671Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F1102": {
@@ -708,12 +718,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F1102",
         "modelSha256": "1b67f07b26ee8473ee4d2fa46eef791b4734d85a83bc640273648f9c6c217c95",
-        "improvement_pct": 13.867874813842167,
-        "matched_issues": 594,
-        "utc_days": 26,
+        "improvement_pct": 13.795987398799072,
+        "matched_issues": 573,
+        "utc_days": 27,
         "wet_days": 15,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:11:09.594236Z",
+        "evidenceAsOf": "2026-12-06T01:22:06.640527Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F1403": {
@@ -721,12 +731,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F1403",
         "modelSha256": "3c16475379ecfba4b08b69692788334be1c9323d012e112291bcc78620bbc0e8",
-        "improvement_pct": 7.085525383554112,
-        "matched_issues": 591,
-        "utc_days": 26,
-        "wet_days": 15,
+        "improvement_pct": 7.38776619518933,
+        "matched_issues": 569,
+        "utc_days": 27,
+        "wet_days": 14,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:19:15.527043Z",
+        "evidenceAsOf": "2026-12-06T01:36:18.515465Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2540": {
@@ -734,12 +744,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F2540",
         "modelSha256": "e7eabe5418027b50389d1cfce392ed3c17b07cb3cb89047e318741f30a885040",
-        "improvement_pct": 6.892006384237644,
-        "matched_issues": 586,
-        "utc_days": 26,
+        "improvement_pct": 6.618454842442005,
+        "matched_issues": 565,
+        "utc_days": 27,
         "wet_days": 13,
-        "coverage": 0.979933110367893,
-        "evidenceAsOf": "2026-12-05T01:11:40.847709Z",
+        "coverage": 0.9792027729636048,
+        "evidenceAsOf": "2026-12-06T01:22:24.223750Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2560": {
@@ -747,7 +757,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F2560",
         "modelSha256": "654f6bf6e61ae2b8b011fa4e2b0e1da3c43aa90995b1da87281610f972c8f76b",
-        "evidenceAsOf": "2026-12-05T01:19:42.219785Z",
+        "evidenceAsOf": "2026-12-06T01:35:36.013668Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F3808": {
@@ -755,7 +765,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F3808",
         "modelSha256": "d23382b270ff3b7a3a2bacc4e3d859957c01dda4f7205bd3a995fdc57d16d0cd",
-        "evidenceAsOf": "2026-12-05T01:12:13.732388Z",
+        "evidenceAsOf": "2026-12-06T01:23:05.478431Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F3102": {
@@ -763,7 +773,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F3102",
         "modelSha256": "516215d2fbc48dbd40e22dfacaf2ffd03234f468ea4f1705a65a3d2555d35043",
-        "evidenceAsOf": "2026-12-05T01:20:11.055392Z",
+        "evidenceAsOf": "2026-12-06T01:37:14.719191Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2470": {
@@ -771,12 +781,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F2470",
         "modelSha256": "dc4b7d51cd496c34f4b55aef5fbf38ac4daeb7ce1d0650230791071eca999c0f",
-        "improvement_pct": 6.003815757741821,
-        "matched_issues": 604,
-        "utc_days": 26,
+        "improvement_pct": 5.939380596113174,
+        "matched_issues": 583,
+        "utc_days": 27,
         "wet_days": 10,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:11:56.559831Z",
+        "evidenceAsOf": "2026-12-06T01:22:42.850122Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2313": {
@@ -784,12 +794,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F2313",
         "modelSha256": "59a6da0ba9210651035e6b30dc5ba414b5ff0a11f32a03f0b8efc66bce8c8af7",
-        "improvement_pct": 6.929857960064151,
-        "matched_issues": 600,
-        "utc_days": 26,
-        "wet_days": 10,
+        "improvement_pct": 6.922500661310398,
+        "matched_issues": 578,
+        "utc_days": 27,
+        "wet_days": 11,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:21:25.650669Z",
+        "evidenceAsOf": "2026-12-06T01:36:36.435426Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2515": {
@@ -797,7 +807,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F2515",
         "modelSha256": "c30fcbd756c90e310464ae231ba898f2b72d0ec2620b0302477f7eba7ef580b9",
-        "evidenceAsOf": "2026-12-05T01:12:29.117761Z",
+        "evidenceAsOf": "2026-12-06T01:23:23.748742Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2581": {
@@ -805,7 +815,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F2581",
         "modelSha256": "2fbcd7545a17c04a8417c6459d80ce6265470d2dd710a195681f4ca99376c19a",
-        "evidenceAsOf": "2026-12-05T01:20:25.016237Z",
+        "evidenceAsOf": "2026-12-06T01:36:55.319124Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F1240": {
@@ -813,7 +823,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F1240",
         "modelSha256": "630e27a84bcb9100e4b824ce9142ad33ced55a753bda3a17e582feaa1210b7d7",
-        "evidenceAsOf": "2026-12-05T01:12:43.601976Z",
+        "evidenceAsOf": "2026-12-06T01:23:39.726085Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2570": {
@@ -821,12 +831,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F2570",
         "modelSha256": "b9966d2c73dab0fa337e1652bb884156949b969995b418453f4fbcfdb6de55c0",
-        "improvement_pct": 7.2594178509588465,
-        "matched_issues": 588,
-        "utc_days": 26,
+        "improvement_pct": 7.173358736812256,
+        "matched_issues": 569,
+        "utc_days": 27,
         "wet_days": 12,
-        "coverage": 0.978369384359401,
-        "evidenceAsOf": "2026-12-05T01:20:54.907183Z",
+        "coverage": 0.9827288428324698,
+        "evidenceAsOf": "2026-12-06T01:37:29.725884Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F2330": {
@@ -834,7 +844,7 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F2330",
         "modelSha256": "45b0cffee352b4dfb223bf055e677443626bde3ba4bb1d7cc3e9a98741986623",
-        "evidenceAsOf": "2026-12-05T01:13:18.863448Z",
+        "evidenceAsOf": "2026-12-06T01:23:57.945279Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F0402": {
@@ -842,12 +852,12 @@
         "basis": "provisional matched evidence",
         "modelId": "yorkshire-0.4.0-F0402",
         "modelSha256": "2aec95bdeca11bdbd8fe33ff314ae643c7fbfcc263d9534b96c72a060f666b12",
-        "improvement_pct": 5.071217997862516,
-        "matched_issues": 599,
-        "utc_days": 26,
+        "improvement_pct": 5.018327399051013,
+        "matched_issues": 577,
+        "utc_days": 27,
         "wet_days": 12,
         "coverage": 1.0,
-        "evidenceAsOf": "2026-12-05T01:21:10.053434Z",
+        "evidenceAsOf": "2026-12-06T01:38:03.835337Z",
         "sourceVersion": "0.10.13-web.2"
       },
       "F1503": {
@@ -855,16 +865,16 @@
         "basis": "phase-response hypothesis; no qualifying portable challenger",
         "modelId": "yorkshire-0.4.0-F1503",
         "modelSha256": "fe24ef95b290197671fcfab409cb44bb70bed465c6d8941aef386f35d9722056",
-        "evidenceAsOf": "2026-12-05T01:12:59.985730Z",
+        "evidenceAsOf": "2026-12-06T01:24:26.315003Z",
         "sourceVersion": "0.10.13-web.2"
       }
     },
     "evidenceBasis": "Latest frozen per-gauge Lab matched ranking; evidenceAsOf records each ranking time. Older evidence retains the bundled choice.",
-    "modelNumber": 16,
-    "modelVersion": "M000016"
+    "modelNumber": 17,
+    "modelVersion": "M000017"
   },
-  "modelNumber": 16,
-  "modelVersion": "M000016",
-  "publishedAt": "2026-12-05T03:00:16.074565Z",
-  "publishedLocalDate": "2026-12-05"
+  "modelNumber": 17,
+  "modelVersion": "M000017",
+  "publishedAt": "2026-12-06T03:00:16.130527Z",
+  "publishedLocalDate": "2026-12-06"
 }
