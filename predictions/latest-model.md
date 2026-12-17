@@ -1,7 +1,7 @@
-# Prediction model M000030
+# Prediction model M000032
 
-Model number: 30. Published 2026-12-16T03:00:18.395203Z.
+Model number: 32. Published 2026-12-17T03:00:14.675990Z.
 
-83 phone-compatible selections from 0.10.13-web.4. Evidence through 2026-12-16T02:13:20.583092+00:00.
+83 phone-compatible selections from 0.10.13-web.4. Evidence through 2026-12-17T02:30:00+00:00.
 
 Experimental matched outcomes; not proof of future accuracy. This updates installed candidate selections, not new coefficients, gauges or code. Welsh research remains separate.
